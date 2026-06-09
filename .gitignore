@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Node (build/generator tooling)
+node_modules/
+npm-debug.log*
+
+# Env / secrets — never publish
+.env
+.env.*
+*.key
+*.pem
